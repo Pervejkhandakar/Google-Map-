@@ -1,0 +1,47 @@
+
+name: pactice
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.2.1
+
+  # Firebase packages
+  firebase_core: ^3.3.0
+  firebase_auth: ^5.1.2
+  firebase_database: ^11.0.0
+  cloud_firestore: ^5.4.0
+
+  # Map packages (No Google API Key)
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+
+  # Location
+  geolocator: ^14.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+  # App Icon Package
+  flutter_launcher_icons: ^0.14.4
+
+# App Icon Configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/map icon.jpg"
+
+flutter:
+  uses-material-design: true

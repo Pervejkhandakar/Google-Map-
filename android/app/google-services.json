@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "260820280313",
+    "project_id": "fatch-data-from-firebase",
+    "storage_bucket": "fatch-data-from-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:260820280313:android:f2c71edeb8e40218cb1328",
+        "android_client_info": {
+          "package_name": "com.example.pactice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA--Dh_Fuus0-c6w6qh06KrVqORqdXYi3g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
